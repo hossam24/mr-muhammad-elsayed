@@ -772,6 +772,11 @@ footer {
 .courses-group { display: none; }
 .courses-group.active { display: grid; }
 
+
+/* ===== SUMMARY TABS SHOW/HIDE ===== */
+.summaries-group { display: none; }
+.summaries-group.active { display: grid; }
+
 /* ===== RESPONSIVE ===== */
 @media (max-width: 900px) {
   nav { padding: 14px 20px; }

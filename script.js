@@ -22,6 +22,34 @@ function showGrade(grade) {
   });
 }
 
+// Summary tabs
+function showSummaryGrade(grade) {
+  // إخفاء كل الملخصات وإزالة الـ Active من كل زراير الملخصات
+  document.querySelectorAll('.summaries-group').forEach(g => g.classList.remove('active'));
+  document.querySelectorAll('.summary-tab').forEach(t => t.classList.remove('active'));
+  
+  // إظهار المرحلة المطلوبة
+  const targetSummaries = document.getElementById(`${grade}-summaries`);
+  if (targetSummaries) {
+    targetSummaries.classList.add('active');
+  }
+  
+  // تفعيل الزرار اللي تم الضغط عليه
+  const e = window.event;
+  if (e && e.target) {
+    e.target.classList.add('active');
+  }
+  
+  // تشغيل الأنيميشن تاني
+  document.querySelectorAll(`#${grade}-summaries .reveal`).forEach(el => {
+    el.classList.remove('visible');
+    setTimeout(() => el.classList.add('visible'), 50);
+  });
+}
+
+// ضيف السطر ده مع باقي تعريفات الـ window تحت عشان الـ HTML يشوفه
+window.showSummaryGrade = showSummaryGrade;
+
 // Mobile menu
 function openMenu() { document.getElementById('mobileMenu').classList.add('open'); }
 function closeMenu() { document.getElementById('mobileMenu').classList.remove('open'); }
