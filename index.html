@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>منصة الحسام | لتعلم اللغة العربية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="nav-logo">منصة <span>الحسام</span></div>
+  <ul class="nav-links">
+    <li><a href="#home">الرئيسية</a></li>
+    <li><a href="#courses">الكورسات</a></li>
+    <li><a href="#plans">الاشتراك</a></li>
+    <li><a href="#about">عن المنصة</a></li>
+    <li><a href="#contact">تواصل معنا</a></li>
+    <li><a href="#summaries">الملخصات</a></li>
+
+    <li><a href="https://wa.me/201019106594" target="_blank" class="nav-cta">💬 واتساب</a></li>
+  </ul>
+  <button class="hamburger" onclick="openMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="close-menu" onclick="closeMenu()">✕</button>
+  <a href="#home" onclick="closeMenu()">الرئيسية</a>
+  <a href="#courses" onclick="closeMenu()">الكورسات</a>
+  <a href="#plans" onclick="closeMenu()">الاشتراك</a>
+  <a href="#about" onclick="closeMenu()">عن المنصة</a>
+  <a href="#contact" onclick="closeMenu()">تواصل معنا</a>
+<a href="#summaries" onclick="closeMenu()">الملخصات</a>
+  <a href="https://wa.me/201019106594" target="_blank" style="color: #25D366 !important;">💬 اشترك الآن</a>
+</div>
+
+<div class="announcement" style="margin-top: 64px;">
+  <span class="announcement-icon">🎓</span>
+  <span class="announcement-text">
+    🔥 التسجيل مفتوح الآن! — كورسات اللغة العربية للترم الثاني (نحو، نصوص، بلاغة) — الأماكن محدودة!
+  </span>
+  <span class="announcement-icon">✨</span>
+</div>
+
+<section id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid-lines"></div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <div class="dot"></div>
+      التسجيل مفتوح الآن
+    </div>
+    <h1 class="hero-title">
+      أتقن لغتك<br>
+      مع <span class="highlight">منصة الحسام</span>
+    </h1>
+    <p class="hero-subtitle">
+      دروس وكورسات أونلاين احترافية في اللغة العربية للمرحلتين الإعدادية والثانوية.<br>
+      تأسيس قوي في النحو والبلاغة، شرح مبسط، وتدريب مستمر على أنماط الامتحانات.
+    </p>
+    <div class="hero-actions">
+      <a href="#courses" class="btn-primary">
+        📚 استعرض الكورسات
+      </a>
+      <a href="https://wa.me/201019106594" target="_blank" class="btn-whatsapp">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        تواصل واتساب
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="stat-card">
+      <div class="stat-number">+500</div>
+      <div class="stat-label">طالب مسجّل</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number">6</div>
+      <div class="stat-label">صفوف دراسية</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number">98%</div>
+      <div class="stat-label">معدل التفوق</div>
+    </div>
+  </div>
+</section>
+
+<section id="courses">
+  <div class="section-header reveal">
+    <div class="section-label">الكورسات الدراسية</div>
+    <h2 class="section-title">كورسات لجميع <span>الصفوف</span></h2>
+  </div>
+
+  <div class="grade-tabs reveal">
+    <button class="grade-tab active" onclick="showGrade('prep')">المرحلة الإعدادية</button>
+    <button class="grade-tab" onclick="showGrade('sec')">المرحلة الثانوية</button>
+  </div>
+
+  <div class="courses-grid courses-group active" id="prep-courses">
+    <div class="course-card reveal">
+      <div class="course-thumbnail" style="background: linear-gradient(135deg,#1a2e5a,#0d1e3c);">📖</div>
+      <div class="course-info">
+        <div class="course-grade">الصف الأول الإعدادي</div>
+        <div class="course-name">لغة عربية أولى إعدادي — الترم الثاني</div>
+        <div class="course-desc">شرح مبسط لقواعد النحو والنصوص مع حل تدريبات شاملة.</div>
+        <div class="course-meta">
+          <div class="course-price">150 <small>جنيه/شهر</small></div>
+          <a href="https://wa.me/201019106594?text=عايز أشترك في كورس أولى إعدادي" target="_blank" class="enroll-btn">اشترك الآن</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="course-card reveal">
+      <div class="course-thumbnail" style="background: linear-gradient(135deg,#1f3a5a,#0e2040);">🖋️</div>
+      <div class="course-info">
+        <div class="course-grade">الصف الثاني الإعدادي</div>
+        <div class="course-name">لغة عربية تانية إعدادي — الترم الثاني</div>
+        <div class="course-desc">منهج كامل مع تركيز على الإعراب والبلاغة المبسطة.</div>
+        <div class="course-meta">
+          <div class="course-price">150 <small>جنيه/شهر</small></div>
+          <a href="https://wa.me/201019106594?text=عايز أشترك في كورس تانية إعدادي" target="_blank" class="enroll-btn">اشترك الآن</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="course-card reveal">
+      <div class="course-thumbnail" style="background: linear-gradient(135deg,#24405e,#102238);">📜</div>
+      <div class="course-info">
+        <div class="course-grade">الصف الثالث الإعدادي</div>
+        <div class="course-name">لغة عربية تالتة إعدادي — مراجعة نهائية</div>
+        <div class="course-desc">مراجعة شاملة وحل قطع نحوية ونماذج امتحانات المحافظات.</div>
+        <div class="course-meta">
+          <div class="course-price">200 <small>جنيه/شهر</small></div>
+          <a href="https://wa.me/201019106594?text=عايز أشترك في كورس تالتة إعدادي" target="_blank" class="enroll-btn">اشترك الآن</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="courses-grid courses-group" id="sec-courses">
+    <div class="course-card reveal">
+      <div class="course-thumbnail" style="background: linear-gradient(135deg,#2d1a4a,#1a0d2e);">📚</div>
+      <div class="course-info">
+        <div class="course-grade">الصف الأول الثانوي</div>
+        <div class="course-name">لغة عربية أولى ثانوي — الترم الثاني</div>
+        <div class="course-desc">تأسيس في البلاغة والأدب مع التطبيق الكامل على النظام الحديث.</div>
+        <div class="course-meta">
+          <div class="course-price">200 <small>جنيه/شهر</small></div>
+          <a href="https://wa.me/201019106594?text=عايز أشترك في كورس أولى ثانوي" target="_blank" class="enroll-btn">اشترك الآن</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="course-card reveal">
+      <div class="course-thumbnail" style="background: linear-gradient(135deg,#3a1a3a,#200d2a);">💡</div>
+      <div class="course-info">
+        <div class="course-grade">الصف الثاني الثانوي</div>
+        <div class="course-name">لغة عربية تانية ثانوي — الترم الثاني</div>
+        <div class="course-desc">تغطية لفروع المادة بنظام المتحرر (قراءة ونصوص متحررة).</div>
+        <div class="course-meta">
+          <div class="course-price">250 <small>جنيه/شهر</small></div>
+          <a href="https://wa.me/201019106594?text=عايز أشترك في كورس تانية ثانوي" target="_blank" class="enroll-btn">اشترك الآن</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="course-card reveal">
+      <div class="course-thumbnail" style="background: linear-gradient(135deg,#4a2a10,#2d1800);">👑</div>
+      <div class="course-info">
+        <div class="course-grade">الصف الثالث الثانوي</div>
+        <div class="course-name">لغة عربية تالتة ثانوي — باقة الثانوية العامة</div>
+        <div class="course-desc">تدريب مكثف على النظام الجديد، إعراب متقدم، وبلاغة شاملة.</div>
+        <div class="course-meta">
+          <div class="course-price">300 <small>جنيه/شهر</small></div>
+          <a href="https://wa.me/201019106594?text=عايز أشترك في كورس تالتة ثانوي" target="_blank" class="enroll-btn">اشترك الآن</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="plans">
+  <div class="section-header reveal">
+    <div class="section-label">باقات الاشتراك</div>
+    <h2 class="section-title">اختار الباقة <span>المناسبة ليك</span></h2>
+  </div>
+
+  <div class="plans-grid">
+    <div class="plan-card basic reveal">
+      <div class="plan-name">الباقة الأساسية</div>
+      <div class="plan-price">150<span style="font-size:20px;color:var(--text-muted)"> ج</span></div>
+      <div class="plan-period">/ شهريًا للمادة</div>
+      <ul class="plan-features">
+        <li class="plan-feature"><span class="check">✓</span> حضور الدروس المباشرة</li>
+        <li class="plan-feature"><span class="check">✓</span> تسجيلات الحصص</li>
+        <li class="plan-feature"><span class="check">✓</span> ملفات PDF للنحو والنصوص</li>
+        <li class="plan-feature"><span class="check">✓</span> متابعة واتساب</li>
+      </ul>
+      <a href="https://wa.me/201019106594?text=عايز أشترك في الباقة الأساسية" target="_blank" class="plan-btn">اشترك الآن</a>
+    </div>
+
+    <div class="plan-card pro reveal">
+      <div class="plan-popular">⭐ الأكثر طلبًا</div>
+      <div class="plan-name">الباقة المميزة</div>
+      <div class="plan-price">250<span style="font-size:20px"> ج</span></div>
+      <div class="plan-period">/ شهريًا</div>
+      <ul class="plan-features">
+        <li class="plan-feature"><span class="check">✓</span> كل مزايا الباقة الأساسية</li>
+        <li class="plan-feature"><span class="check">✓</span> ورش عمل لحل القطع النحوية</li>
+        <li class="plan-feature"><span class="check">✓</span> جلسات تقوية خاصة</li>
+        <li class="plan-feature"><span class="check">✓</span> تصحيح امتحانات وتعبير فوري</li>
+        <li class="plan-feature"><span class="check">✓</span> دعم أولياء الأمور</li>
+      </ul>
+      <a href="https://wa.me/201019106574?text=عايز أشترك في الباقة المميزة" target="_blank" class="plan-btn">ابدأ الآن</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about-container">
+    <div class="about-visual reveal">
+      <div class="about-avatar-wrap">
+        <img src="teacher-image.jpg" alt="صورة المدرس" class="teacher-image">
+      </div>
+      <div class="about-badge-floating">
+        <span class="num">+20</span>
+        <span class="lbl">سنوات خبرة</span>
+      </div>
+    </div>
+    <div class="about-content">
+      <div class="section-header">
+        <div class="section-label">من نحن</div>
+        <h2 class="section-title">منصة <span>الحسام</span></h2>
+      </div>
+      <p class="about-text">
+        منصة متخصصة في تدريس اللغة العربية للأستاذ محمد السيد موجه أول لغة عربية بخبرة تزيد عن 20 سنة للمرحلتين الإعدادية والثانوية. نهدف إلى تبسيط قواعد النحو والصرف، وتذوق نصوص الأدب والبلاغة بطريقة ممتعة وسهلة الفهم.
+      </p>
+      <p class="about-text">
+        نقدم دروساً أونلاين تفاعلية تضمن لكل طالب التأسيس السليم والوصول لأعلى الدرجات في النظام التعليمي الحديث.
+      </p>
+      <ul class="about-points reveal">
+        <li><span>🎓</span> شرح وافي لكل فروع اللغة العربية</li>
+        <li><span>📍</span> متاح أونلاين لجميع المحافظات</li>
+        <li><span>💬</span> تدريب مكثف على النصوص المتحررة</li>
+        <li><span>📄</span> بنك أسئلة وشيتات مجانية مع الاشتراك</li>
+      </ul>
+      <a href="https://wa.me/201019106594" target="_blank" class="btn-whatsapp" style="display:inline-flex;margin-top:8px;">
+        💬 تواصل معي مباشرةً
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact-container">
+    <div class="section-header reveal">
+      <div class="section-label">تواصل معنا</div>
+      <h2 class="section-title">خطوة وهتبقى <span>معانا</span></h2>
+    </div>
+    <p class="contact-intro reveal">
+      أي سؤال عن فروع المادة؟ عايز تعرف أكثر عن الكورسات أو الأسعار؟<br>ابعت رسالة على واتساب وهرد عليك في أقرب وقت.
+    </p>
+    <div class="contact-cards reveal">
+      <a href="tel:+201019106594" class="contact-card">
+        <div class="icon">📞</div>
+        <div class="label">اتصل بنا</div>
+        <div class="value">01X-XXXX-XXXX</div>
+      </a>
+      <a href="mailto:contact@alhusam.com" class="contact-card">
+        <div class="icon">📧</div>
+        <div class="label">البريد الإلكتروني</div>
+        <div class="value">HossamMahamed321@gmail.com</div>
+      </a>
+    </div>
+    <a href="https://wa.me/01019106594?text=السلام عليكم، عايز أعرف أكثر عن كورسات اللغة العربية" target="_blank" class="whatsapp-big reveal">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+      ابدأ المحادثة على واتساب
+    </a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">منصة <span>الحسام</span></div>
+  <p class="footer-tagline">منصة تعليمية أونلاين لتعلم اللغة العربية — إعدادي وثانوي</p>
+  <ul class="footer-links">
+    <li><a href="#home">الرئيسية</a></li>
+    <li><a href="#courses">الكورسات</a></li>
+    <li><a href="#plans">الاشتراك</a></li>
+    <li><a href="#about">عن المنصة</a></li>
+    <li><a href="#contact">تواصل</a></li>
+  </ul>
+  <p class="footer-copy">© 2025 منصة الحسام — جميع الحقوق محفوظة</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
